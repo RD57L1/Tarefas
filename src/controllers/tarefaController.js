@@ -51,4 +51,4 @@ exports.excluirTarefa = (req, res) => {
     }
 
     res.json({ mensagem: "Tarefa removida com sucesso" });
-};
+}; 
