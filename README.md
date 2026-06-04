@@ -595,3 +595,17 @@ const express = require('express');
   });
 
   module.exports = router;
+
+  # - Cadastrar Usuário com o Postman
+
+  URL: http://localhost:3000/api/usuarios
+
+  Método: POST
+
+  Corpo (JSON):
+
+  {
+    "nome": "Rodrigo Nascimento",
+    "email": "rodrigonascimento1965@gmail.com",
+    "senha": "********"
+}
